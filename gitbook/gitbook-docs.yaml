@@ -30,6 +30,7 @@ site:
           default: true
           content:
             directory: ./how-to/product-docs
+            language: ko
     - type: section
       key: section-3
       title: 문제 해결
@@ -43,3 +44,4 @@ site:
           default: true
           content:
             directory: ./troubleshooting/product-docs
+            language: ko
